@@ -1,6 +1,6 @@
 ---
 name: angular-contribution
-description: Find, prove and prepare a pull request to the angular/angular repo (framework packages, angular.dev docs in adev, docs-infra, DevTools) following Angular's own contributor docs: setup with pnpm and Bazel, running targeted tests, commit message format, coding standards, docs authoring rules, target labels and the PR template. Trigger when asked to contribute to Angular, fix an angular.dev docs error, run Angular's tests, write an Angular commit message, or prepare an Angular PR.
+description: "Find, prove and prepare a pull request to the angular/angular repo (framework packages, angular.dev docs in adev, docs-infra, DevTools) following Angular's own contributor docs: setup with pnpm and Bazel, running targeted tests, commit message format, coding standards, docs authoring rules, target labels and the PR template. Trigger when asked to contribute to Angular, fix an angular.dev docs error, run Angular's tests, write an Angular commit message, or prepare an Angular PR."
 license: MIT
 metadata:
   author: erkamyaman
